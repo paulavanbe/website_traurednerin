@@ -216,10 +216,11 @@
     </div>
     <form class="kf-dark" id="anfrage" action="https://submit-form.com/QBtx7arEy" method="POST" onsubmit="return sendAnfrage(event)" style="border:1px solid rgba(224,160,124,0.45);padding:clamp(24px,2.8vw,36px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:24px 28px;align-items:end;font-family:'Montserrat',sans-serif">
       <p style="grid-column:1/-1;margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;color:#f0cdb6">Bitte füllt alle Felder aus.</p>
-      <label class="kf-label">Name *<input class="kf-input" name="Name" autocomplete="name" required></label>
+      <label class="kf-label">Vorname *<input class="kf-input" name="Vorname" autocomplete="given-name" required></label>
+      <label class="kf-label">Nachname *<input class="kf-input" name="Nachname" autocomplete="family-name" required></label>
       <label class="kf-label">E-Mail *<input class="kf-input" type="email" name="email" autocomplete="email" required></label>
       <label class="kf-label">Telefon *<input class="kf-input" type="tel" name="Telefon" autocomplete="tel" required></label>
-      <label class="kf-label">Wunschdatum *<input class="kf-input" type="date" name="Wunschdatum" required></label>
+      <label class="kf-label" style="grid-column:1/-1">Wunschdatum *<input class="kf-input" type="date" name="Wunschdatum" required></label>
       <label class="kf-label" style="grid-column:1/-1">Location der Trauung *<input class="kf-input" name="Location" required></label>
       <label class="kf-label" style="grid-column:1/-1">Ein paar Worte über Euch *<textarea class="kf-input" name="Ueber-uns" rows="4" required style="height:auto;min-height:104px;padding:8px 0;line-height:1.45;resize:vertical"></textarea></label>
       <input type="text" name="_honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
